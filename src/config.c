@@ -171,6 +171,8 @@ static int parse_setting(const char* k, char* v, struct filter_settings* setting
     try(parse_padding(v, &settings->padding));
   else if (strcmp("max_window", k) == 0)
     try(parse_bool(v, &settings->max_window));
+  else if (strcmp("anti_gro", k) == 0)
+    try(parse_bool(v, &settings->anti_gro));
   else
     return 0;
   return 1;
